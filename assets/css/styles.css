@@ -138,6 +138,7 @@ strong { font-weight: 600; }
   top: 0;
   z-index: 100;
   background: rgba(255, 255, 255, 0.92);
+  -webkit-backdrop-filter: saturate(180%) blur(8px);
   backdrop-filter: saturate(180%) blur(8px);
   border-bottom: 1px solid var(--hairline);
 }
@@ -577,4 +578,115 @@ a.pillar:hover .pillar__index { color: var(--ink); }
 .nav__cta--menu { display: none; }
 @media (max-width: 820px) {
   .nav__cta--menu { display: block; }
+}
+
+/* ==========================================================================
+   Scroll reveal — fade + rise as content enters the viewport
+   Initial hidden state only applies when JS is active (html.js) AND the
+   visitor hasn't asked for reduced motion. If JS fails, a head-script
+   failsafe reveals everything, so content can never get stuck hidden.
+   ========================================================================== */
+@media (prefers-reduced-motion: no-preference) {
+  html.js [data-reveal] {
+    opacity: 0;
+    transform: translateY(28px);
+    transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+    will-change: opacity, transform;
+  }
+  html.js [data-reveal].is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Offset anchored jumps so the sticky header doesn't cover the target */
+.pillar,
+section[id] {
+  scroll-margin-top: 90px;
+}
+
+/* ==========================================================================
+   Pillar accordion (The Plan)
+   ========================================================================== */
+.pillar--accordion { display: block; }
+
+.pillar__trigger {
+  display: grid;
+  grid-template-columns: 3.5rem 1fr auto;
+  align-items: start;
+  gap: clamp(1rem, 3vw, 2.5rem);
+  width: 100%;
+  text-align: left;
+  background: none;
+  border: 0;
+  margin: 0;
+  padding: 0;
+  font: inherit;
+  color: inherit;
+  cursor: pointer;
+}
+.pillar__heads { display: block; }
+.pillar__trigger .pillar__name { display: block; margin: 0 0 0.4rem; transition: color 0.15s ease; }
+.pillar__trigger .pillar__body { margin: 0; }
+.pillar__trigger:hover .pillar__name { color: var(--accent); }
+.pillar__trigger[aria-expanded="true"] .pillar__index { color: var(--ink); }
+
+.pillar__chev {
+  width: 2.25rem;
+  height: 2.25rem;
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--hairline);
+  color: var(--ink);
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+              background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+.pillar__chev svg { width: 16px; height: 16px; }
+.pillar__trigger:hover .pillar__chev { border-color: var(--ink); }
+.pillar__trigger[aria-expanded="true"] .pillar__chev {
+  transform: rotate(45deg);
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+
+/* Reliable JS-driven height animation (0 <-> content <-> auto) */
+.pillar__panel {
+  height: 0;
+  overflow: hidden;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .pillar__panel { transition: height 0.42s cubic-bezier(0.16, 1, 0.3, 1); }
+}
+.pillar__panel-inner { min-height: 0; }
+
+.pillar__detail {
+  padding: 1.5rem 0 0.25rem;
+  padding-left: calc(3.5rem + clamp(1rem, 3vw, 2.5rem));
+  max-width: 70ch;
+}
+.pillar__detail h4 {
+  font-family: var(--font-body);
+  font-weight: 600;
+  font-size: 0.8125rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin: 1.5rem 0 0.6rem;
+}
+.pillar__detail h4:first-child { margin-top: 0; }
+.pillar__detail p { color: var(--ink); margin: 0 0 0.75rem; }
+.pillar__detail ul { margin: 0 0 0.75rem; padding-left: 1.15rem; }
+.pillar__detail li { margin-bottom: 0.45rem; }
+
+@media (max-width: 600px) {
+  .pillar__trigger { grid-template-columns: 2.25rem 1fr auto; gap: 1rem; }
+  .pillar__detail { padding-left: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pillar__chev { transition: none; }
 }

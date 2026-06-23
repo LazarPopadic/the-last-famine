@@ -48,7 +48,7 @@ the-last-famine/
 ├─ README.md
 └─ assets/
    ├─ css/styles.css     One shared stylesheet (design system)
-   ├─ js/main.js         One shared script (nav, count-up, share, copy-link)
+   ├─ js/main.js         One shared script (nav, scroll-reveal, count-up, pillar accordion, share, copy-link)
    ├─ img/
    │  ├─ og-image.png    Social share image (1200×630)
    │  └─ og-image.html   Source for regenerating the PNG
@@ -109,7 +109,7 @@ The numbers do the talking. White space, minimal color, big confident type. Defi
 - **Positive (rarely)** `#0E7C5A` — solution/target figures.
 - **Type:** Space Grotesk 700 (display + big stats), Inter 400/500/600 (body). Tabular figures on all stats.
 
-Motion (count-up on stats) respects `prefers-reduced-motion`. Mobile nav is a vanilla-JS hamburger with correct ARIA.
+**Motion.** Sections fade and rise into view on scroll (`[data-reveal]`), stat numbers count up, and the five pillars on The Plan are click-to-expand accordions (each opens *How it works*, *Methods that work*, and *What success looks like*). All of it respects `prefers-reduced-motion: reduce` — animations are skipped and content shows instantly. The reveal/count-up use a scroll + position check (not IntersectionObserver) so they fire reliably in every browser, and a tiny `<head>` failsafe guarantees content can never get stuck hidden if a script fails to load. Mobile nav is a vanilla-JS hamburger with correct ARIA.
 
 ---
 

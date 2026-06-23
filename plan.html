@@ -29,6 +29,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet" />
 
   <link rel="stylesheet" href="assets/css/styles.css" />
+  <script>document.documentElement.classList.add('js');setTimeout(function(){if(!window.__revealReady){var e=document.querySelectorAll('[data-reveal]');for(var i=0;i<e.length;i++)e[i].classList.add('is-visible');}},2500);</script>
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to content</a>
@@ -58,7 +59,7 @@
   <main id="main">
 
     <!-- INTRO -->
-    <section class="hero">
+    <section data-reveal class="hero">
       <div class="wrap">
         <p class="eyebrow">The plan</p>
         <h1 class="hero__headline">Five pillars to end famine.</h1>
@@ -68,49 +69,140 @@
 
     <hr class="rule" />
 
-    <!-- THE PILLARS (full) -->
-    <section class="section" aria-labelledby="pillars-title">
+    <!-- THE PILLARS (full — click to expand each) -->
+    <section data-reveal class="section" aria-labelledby="pillars-title">
       <div class="wrap">
         <h2 id="pillars-title" class="section-title">The five pillars.</h2>
+        <p class="lede prose" style="margin-top: 1.25rem;">Click any pillar to open how it works, the methods that already work, and what success looks like.</p>
         <div class="pillars" style="margin-top: 2.5rem;">
 
-          <article class="pillar" id="trigger">
-            <span class="pillar__index">01</span>
-            <div>
-              <h3 class="pillar__name">The Trigger</h3>
-              <p class="pillar__body">Pre-committed funds released automatically when independent early-warning data crosses an agreed line — before a famine is declared. No appeal, no news cycle, no delay.</p>
+          <article class="pillar pillar--accordion" id="trigger">
+            <button class="pillar__trigger" type="button" aria-expanded="false" aria-controls="trigger-panel">
+              <span class="pillar__index">01</span>
+              <span class="pillar__heads">
+                <span class="pillar__name">The Trigger</span>
+                <span class="pillar__body">Pre-committed funds released automatically when independent early-warning data crosses an agreed line — before a famine is declared. No appeal, no news cycle, no delay.</span>
+              </span>
+              <span class="pillar__chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="pillar__panel" id="trigger-panel" role="region" aria-label="The Trigger — detail" aria-hidden="true">
+              <div class="pillar__panel-inner"><div class="pillar__detail">
+                <h4>How it works</h4>
+                <p>Agree the threshold in advance. Independent early-warning data — rainfall, market prices, food-security phase classifications — acts as a switch. When the data crosses the line, money that has already been set aside is released automatically. No committee meeting, no appeal, no waiting for a declaration.</p>
+                <h4>Methods that work</h4>
+                <ul>
+                  <li><strong>Forecast-based financing / anticipatory action</strong> — pre-agreed plans and funds activated by a forecast (used by the Red Cross movement, UN OCHA, and WFP).</li>
+                  <li><strong>Trigger contracts tied to standard indicators</strong> — the IPC / Cadre Harmonisé phase scale and FEWS NET early-warning data as the agreed line.</li>
+                  <li><strong>Sovereign risk pools and parametric insurance</strong> — index-based payouts that release on a measured shock (e.g. African Risk Capacity-style cover).</li>
+                  <li><strong>Crisis-modifier budget lines</strong> — built into existing programs so money can flex without re-approval.</li>
+                </ul>
+                <h4>What success looks like</h4>
+                <p>Funds move weeks to months before any declaration, the release is automatic and independently audited, and no zone waits on a news cycle to get help.</p>
+              </div></div>
             </div>
           </article>
 
-          <article class="pillar" id="transfer">
-            <span class="pillar__index">02</span>
-            <div>
-              <h3 class="pillar__name">The Transfer</h3>
-              <p class="pillar__body">Direct cash where markets work: dignity, choice, and support for local traders and farmers — money in the hands of the people who know what they need.</p>
+          <article class="pillar pillar--accordion" id="transfer">
+            <button class="pillar__trigger" type="button" aria-expanded="false" aria-controls="transfer-panel">
+              <span class="pillar__index">02</span>
+              <span class="pillar__heads">
+                <span class="pillar__name">The Transfer</span>
+                <span class="pillar__body">Direct cash where markets work: dignity, choice, and support for local traders and farmers — money in the hands of the people who know what they need.</span>
+              </span>
+              <span class="pillar__chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="pillar__panel" id="transfer-panel" role="region" aria-label="The Transfer — detail" aria-hidden="true">
+              <div class="pillar__panel-inner"><div class="pillar__detail">
+                <h4>How it works</h4>
+                <p>Where markets are still functioning, give people money, not just commodities. Cash lets a family buy exactly what it needs, and it keeps local traders and farmers in business instead of undercutting them with imported aid.</p>
+                <h4>Methods that work</h4>
+                <ul>
+                  <li><strong>Unconditional cash transfers</strong> — delivered fast via mobile money and digital wallets where the infrastructure exists.</li>
+                  <li><strong>Cash-plus</strong> — money paired with nutrition counselling or health referrals so it goes further.</li>
+                  <li><strong>Vouchers with local vendors</strong> — where physical cash isn't safe or practical.</li>
+                  <li><strong>Shock-responsive social protection</strong> — scaling up an existing safety net during a shock rather than building a parallel system from scratch.</li>
+                </ul>
+                <h4>What success looks like</h4>
+                <p>Aid arrives as choice and dignity, local markets are strengthened rather than displaced, and delivery is fast with low overhead.</p>
+              </div></div>
             </div>
           </article>
 
-          <article class="pillar" id="ground">
-            <span class="pillar__index">03</span>
-            <div>
-              <h3 class="pillar__name">The Ground</h3>
-              <p class="pillar__body">Shrink the vulnerable population every year: better seeds and soil for smallholders, storage so harvests don't rot, roads and cold chains so food reaches markets.</p>
+          <article class="pillar pillar--accordion" id="ground">
+            <button class="pillar__trigger" type="button" aria-expanded="false" aria-controls="ground-panel">
+              <span class="pillar__index">03</span>
+              <span class="pillar__heads">
+                <span class="pillar__name">The Ground</span>
+                <span class="pillar__body">Shrink the vulnerable population every year: better seeds and soil for smallholders, storage so harvests don't rot, roads and cold chains so food reaches markets.</span>
+              </span>
+              <span class="pillar__chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="pillar__panel" id="ground-panel" role="region" aria-label="The Ground — detail" aria-hidden="true">
+              <div class="pillar__panel-inner"><div class="pillar__detail">
+                <h4>How it works</h4>
+                <p>Cut the number of people who are one bad season away from catastrophe. That means making smallholder farming more resilient and food systems less wasteful, so a failed harvest no longer tips households into crisis.</p>
+                <h4>Methods that work</h4>
+                <ul>
+                  <li><strong>Improved and drought-tolerant seed</strong> plus soil-health programs (integrated soil fertility management).</li>
+                  <li><strong>On-farm and community storage</strong> to cut post-harvest losses.</li>
+                  <li><strong>Rural roads, cold chains and market access</strong> so harvests actually reach buyers.</li>
+                  <li><strong>Water harvesting, irrigation and climate-smart agriculture</strong>, with index insurance to protect farmers against shocks.</li>
+                </ul>
+                <h4>What success looks like</h4>
+                <p>The exposed population falls year on year, more of each harvest survives to market, and fewer households slip into crisis when the rains fail.</p>
+              </div></div>
             </div>
           </article>
 
-          <article class="pillar" id="floor">
-            <span class="pillar__index">04</span>
-            <div>
-              <h3 class="pillar__name">The Floor</h3>
-              <p class="pillar__body">The first 1,000 days — from conception to age 2 — protected without exception: micronutrients, therapeutic feeding, maternal nutrition. The cheapest high-return investment there is.</p>
+          <article class="pillar pillar--accordion" id="floor">
+            <button class="pillar__trigger" type="button" aria-expanded="false" aria-controls="floor-panel">
+              <span class="pillar__index">04</span>
+              <span class="pillar__heads">
+                <span class="pillar__name">The Floor</span>
+                <span class="pillar__body">The first 1,000 days — from conception to age 2 — protected without exception: micronutrients, therapeutic feeding, maternal nutrition. The cheapest high-return investment there is.</span>
+              </span>
+              <span class="pillar__chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="pillar__panel" id="floor-panel" role="region" aria-label="The Floor — detail" aria-hidden="true">
+              <div class="pillar__panel-inner"><div class="pillar__detail">
+                <h4>How it works</h4>
+                <p>Protect the first 1,000 days — conception to age two — without exception. This is the window in which malnutrition does permanent, irreversible damage, and the window where intervention pays back the most.</p>
+                <h4>Methods that work</h4>
+                <ul>
+                  <li><strong>Ready-to-use therapeutic food (RUTF)</strong> to treat severe acute malnutrition.</li>
+                  <li><strong>Micronutrient supplementation and food fortification.</strong></li>
+                  <li><strong>Maternal nutrition, breastfeeding support and antenatal care.</strong></li>
+                  <li><strong>Community-based management of acute malnutrition (CMAM)</strong> with routine growth monitoring.</li>
+                </ul>
+                <h4>What success looks like</h4>
+                <p>Every child in a covered zone reaches age two without stunting from preventable hunger, and therapeutic feeding never runs out.</p>
+              </div></div>
             </div>
           </article>
 
-          <article class="pillar" id="peace-clause">
-            <span class="pillar__index">05</span>
-            <div>
-              <h3 class="pillar__name">The Peace Clause</h3>
-              <p class="pillar__body">Most acute hunger is man-made; using starvation as a weapon is a war crime. Name it, and make humanitarian access non-negotiable.</p>
+          <article class="pillar pillar--accordion" id="peace-clause">
+            <button class="pillar__trigger" type="button" aria-expanded="false" aria-controls="peace-clause-panel">
+              <span class="pillar__index">05</span>
+              <span class="pillar__heads">
+                <span class="pillar__name">The Peace Clause</span>
+                <span class="pillar__body">Most acute hunger is man-made; using starvation as a weapon is a war crime. Name it, and make humanitarian access non-negotiable.</span>
+              </span>
+              <span class="pillar__chev" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></span>
+            </button>
+            <div class="pillar__panel" id="peace-clause-panel" role="region" aria-label="The Peace Clause — detail" aria-hidden="true">
+              <div class="pillar__panel-inner"><div class="pillar__detail">
+                <h4>How it works</h4>
+                <p>Most modern famine is man-made. Where starvation is used as a weapon or access is deliberately blocked, no forecast and no amount of money helps until access is forced open. Treat it as the war crime it already is under international law.</p>
+                <h4>Methods that work</h4>
+                <ul>
+                  <li><strong>Enforce the law that exists</strong> — UN Security Council Resolution 2417 (condemning the starvation of civilians as a method of warfare) and international humanitarian law.</li>
+                  <li><strong>Negotiated humanitarian corridors and access agreements.</strong></li>
+                  <li><strong>Independent monitoring and documentation</strong> of deliberate denial of access, building the record for accountability.</li>
+                  <li><strong>Diplomatic and legal pressure</strong> tied to concrete access benchmarks.</li>
+                </ul>
+                <h4>What success looks like</h4>
+                <p>Humanitarian access is treated as non-negotiable, and deliberate starvation is named, documented, and prosecuted rather than tolerated.</p>
+              </div></div>
             </div>
           </article>
 
@@ -120,16 +212,17 @@
 
     <hr class="rule" />
 
-    <!-- THE TARGETS -->
-    <section class="section" aria-labelledby="targets-title">
+    <!-- THE TARGETS / WHAT SUCCESS LOOKS LIKE -->
+    <section data-reveal class="section" aria-labelledby="targets-title">
       <div class="wrap">
-        <p class="eyebrow">The targets</p>
-        <h2 id="targets-title" class="section-title">What success looks like.</h2>
+        <p class="eyebrow">What success looks like</p>
+        <h2 id="targets-title" class="section-title">The bar we hold ourselves to.</h2>
+        <p class="lede prose" style="margin-top: 1.5rem;">Not "less suffering." Not "better-funded relief." A specific, measurable end state — and the honesty to be judged against it.</p>
         <ul class="targets prose" style="margin-top: 2.5rem;">
-          <li><span class="check" aria-hidden="true">→</span><span>A pre-financed trigger across the <strong>20 highest-risk zones</strong> within five years.</span></li>
-          <li><span class="check" aria-hidden="true">→</span><span>Response <strong>before</strong> official famine declaration in most of them.</span></li>
-          <li><span class="check" aria-hidden="true">→</span><span>A year-on-year fall in the number of people exposed.</span></li>
-          <li><span class="check" aria-hidden="true">→</span><span><strong>Zero</strong> famines declared in any fully-covered zone.</span></li>
+          <li><span class="check" aria-hidden="true">→</span><span><strong>Pre-financed triggers in the 20 highest-risk zones within five years.</strong> Money committed and contracts signed <em>before</em> any crisis — not pledged at a conference after one.</span></li>
+          <li><span class="check" aria-hidden="true">→</span><span><strong>Aid that arrives before the declaration.</strong> In most covered zones, support reaches people weeks to months ahead of an official famine call.</span></li>
+          <li><span class="check" aria-hidden="true">→</span><span><strong>A shrinking exposed population, year on year.</strong> Fewer households one bad season from catastrophe — the vulnerability itself going down, not just being managed.</span></li>
+          <li><span class="check" aria-hidden="true">→</span><span><strong>Zero famines declared in any fully-covered zone.</strong> The real test. Where the system is fully in place, a famine declaration is treated as a failure of the whole model.</span></li>
         </ul>
       </div>
     </section>
@@ -137,7 +230,7 @@
     <hr class="rule" />
 
     <!-- THE COST -->
-    <section class="section" aria-labelledby="cost-title">
+    <section data-reveal class="section" aria-labelledby="cost-title">
       <div class="wrap">
         <p class="eyebrow">The cost</p>
         <h2 id="cost-title" class="section-title">It is not a money problem.</h2>
@@ -152,7 +245,7 @@
     <hr class="rule" />
 
     <!-- THIS HAS BEEN TRIED -->
-    <section class="section" aria-labelledby="tried-title">
+    <section data-reveal class="section" aria-labelledby="tried-title">
       <div class="wrap">
         <p class="eyebrow">Honest answer</p>
         <h2 id="tried-title" class="section-title">"This has been tried."</h2>
