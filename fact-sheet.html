@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fact Sheet — The Last Famine</title>
+  <meta name="description" content="Key statistics and boilerplate for The Last Famine, a plan to end famine in our lifetime." />
+  <link rel="canonical" href="https://lazarpopadic.github.io/the-last-famine/fact-sheet.html" />
+  <link rel="icon" href="data:image/svg+xml,&lt;svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22&gt;&lt;rect width=%22100%22 height=%22100%22 fill=%22%23D81E1E%22/&gt;&lt;/svg&gt;" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --ink: #0A0A0A; --muted: #6B7280; --hairline: #E5E7EB; --accent: #D81E1E; --positive: #0E7C5A;
+      --display: "Space Grotesk", system-ui, sans-serif;
+      --body: "Inter", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; background: #fff; color: var(--ink);
+      font-family: var(--body); line-height: 1.55; font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+    .sheet { max-width: 800px; margin: 0 auto; padding: 3rem 2.5rem; }
+    .topbar { display: flex; justify-content: space-between; align-items: baseline; border-bottom: 2px solid var(--ink); padding-bottom: 1rem; }
+    .wordmark { font-family: var(--display); font-weight: 700; letter-spacing: 0.02em; text-transform: uppercase; font-size: 1.1rem; }
+    .doc-type { font-size: 0.75rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--muted); }
+    h1 { font-family: var(--display); font-weight: 700; letter-spacing: -0.02em; line-height: 1.05; font-size: 2.25rem; margin: 1.75rem 0 0.25rem; }
+    .tagline { color: var(--muted); font-size: 1.05rem; margin: 0 0 2rem; }
+    h2 { font-family: var(--body); font-weight: 600; font-size: 0.8125rem; letter-spacing: 0.12em; text-transform: uppercase; color: var(--muted); margin: 2rem 0 1rem; }
+    .stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 2rem; }
+    .stat { border-top: 1px solid var(--hairline); padding-top: 0.6rem; }
+    .stat .n { font-family: var(--display); font-weight: 700; font-size: 2.4rem; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; line-height: 1; }
+    .stat .n.accent { color: var(--accent); }
+    .stat .c { font-size: 0.95rem; margin-top: 0.35rem; }
+    .stat .s { font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); margin-top: 0.35rem; }
+    .pillars { margin: 0; padding: 0; list-style: none; }
+    .pillars li { padding: 0.5rem 0; border-top: 1px solid var(--hairline); font-size: 0.95rem; }
+    .pillars b { font-family: var(--display); }
+    .boiler { border-left: 3px solid var(--accent); padding-left: 1rem; font-size: 0.95rem; color: var(--ink); }
+    .foot { margin-top: 2.5rem; border-top: 1px solid var(--hairline); padding-top: 1rem; font-size: 0.8rem; color: var(--muted); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem; }
+    a { color: var(--ink); }
+    @media print {
+      @page { margin: 0; size: A4; }
+      .sheet { padding: 1.1cm 1.3cm; max-width: none; }
+      body { font-size: 9.5pt; line-height: 1.4; }
+      h1 { font-size: 1.9rem; margin: 1rem 0 0.2rem; }
+      .tagline { margin-bottom: 1.1rem; }
+      h2 { margin: 1.1rem 0 0.5rem; }
+      .stats { gap: 0.8rem 1.6rem; }
+      .stat .n { font-size: 1.9rem; }
+      .pillars li { padding: 0.32rem 0; }
+      .foot { margin-top: 1.2rem; }
+    }
+    @media (max-width: 600px) { .stats { grid-template-columns: 1fr; } .sheet { padding: 2rem 1.25rem; } }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="topbar">
+      <span class="wordmark">The Last Famine</span>
+      <span class="doc-type">Fact sheet</span>
+    </div>
+
+    <h1>A plan to end famine in our lifetime.</h1>
+    <p class="tagline">We move before the crisis, not after.</p>
+
+    <h2>The paradox, in numbers</h2>
+    <div class="stats">
+      <div class="stat"><div class="n">10B+</div><div class="c">people could be fed by the food we grow — about 1.5× the world's population.</div><div class="s">FAO</div></div>
+      <div class="stat"><div class="n">⅓</div><div class="c">of all food is lost or wasted.</div><div class="s">FAO</div></div>
+      <div class="stat"><div class="n accent">700M+</div><div class="c">people go hungry.</div><div class="s">FAO, SOFI</div></div>
+      <div class="stat"><div class="n accent">~45%</div><div class="c">of deaths in children under 5 are linked to malnutrition.</div><div class="s">UNICEF</div></div>
+      <div class="stat"><div class="n">$40B</div><div class="c">per year would close the gap — less than one week of global military spending (~$2.4T/yr).</div><div class="s">Ceres2030-range; SIPRI</div></div>
+      <div class="stat"><div class="n">7:1</div><div class="c">some studies put the return on anticipatory action as high as $7 for every $1 spent.</div><div class="s">Anticipatory action research</div></div>
+    </div>
+
+    <h2>The five pillars</h2>
+    <ul class="pillars">
+      <li><b>The Trigger</b> — money that moves on a forecast, before a famine is declared.</li>
+      <li><b>The Transfer</b> — direct cash where markets work: dignity, choice, local support.</li>
+      <li><b>The Ground</b> — fewer people exposed each year: seeds, soil, storage, roads.</li>
+      <li><b>The Floor</b> — the first 1,000 days protected without exception.</li>
+      <li><b>The Peace Clause</b> — starvation as a weapon is a war crime; access is non-negotiable.</li>
+    </ul>
+
+    <h2>Boilerplate</h2>
+    <p class="boiler">The Last Famine is a campaign to end famine in our lifetime by shifting the world from reaction to anticipation — pre-committing funds that release on early-warning forecasts, paired with direct cash, smallholder investment, a child-nutrition floor, and a demand for humanitarian access. The world already grows enough food for over 10 billion people; more than 700 million still go hungry, and the cost of closing the gap is less than a week of global military spending. Contact: hello@thelastfamine.org.</p>
+
+    <div class="foot">
+      <span>thelastfamine.org · hello@thelastfamine.org</span>
+      <span>Sources: FAO · FAO/SOFI · UNICEF · Ceres2030-range estimate · SIPRI</span>
+    </div>
+  </div>
+</body>
+</html>
